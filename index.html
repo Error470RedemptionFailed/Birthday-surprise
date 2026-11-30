@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Birthday Surprise ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="floating-flowers" id="flowers"></div>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="small-label">
+                HIII, A LITTLE SOMETHING FOR YOU
+            </span>
+
+            <h1>
+                Happy Belated<br>
+                <span>Birthday!</span>
+            </h1>
+
+            <p class="hero-description">
+                Late man ako, pero I didn't want
+                to miss the chance to make you smile.
+            </p>
+
+            <div class="flower-decoration">🌷 ✿ 🌸</div>
+
+            <button class="main-button" onclick="openLetter()">
+                Open♡
+            </button>
+
+            <p class="scroll-hint">
+                Made with a little love and flowers
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="letter-section" id="letter">
+
+        <div class="section-heading">
+            <span class="small-label">A MESSAGE FOR YOU</span>
+
+            <h2>A Little Birthday Letter</h2>
+
+            <p>Something I wanted you to know.</p>
+        </div>
+
+        <div class="envelope-container" id="envelope"
+             onclick="openEnvelope()">
+
+            <div class="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+                    <span>Dear Cassy,</span>
+
+                    <p>
+                        First of all, happy belated birthday!
+                        Sorry if this greeting came a little late,
+                        but I still wanted to make something
+                        special for you.
+                    </p>
+
+                    <p>
+                        I hope your birthday was filled with
+                        happiness and good memories,
+                        and all the little things that make
+                        life wonderful.
+                    </p>
+
+                    <p>
+                        Even though we're still getting to know
+                        each other, I'm glad our paths crossed.
+                        I hope you continue to meet wonderful
+                        people, discover beautiful things,
+                        and experience moments worth remembering.
+                    </p>
+
+                    <p>
+                        May this new chapter bring you more
+                        reasons to smile, opportunities to grow,
+                        and countless little adventures.
+                    </p>
+
+                    <p>
+                        Take care always, and keep being you!
+                    </p>
+
+                    <span class="letter-signature">
+                        With warm wishes, ♡
+                    </span>
+                </div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-heart">♡</div>
+
+            </div>
+
+            <p class="envelope-hint">
+                Click the envelope to open your letter
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="cake-section" id="cake">
+
+        <div class="section-heading">
+
+            <span class="small-label">MAKE A WISH</span>
+
+            <h2>A Cake Just For You!</h2>
+
+            <p>
+                A little birthday cake, kse ito lang mabigay ko HAHAHA
+            </p>
+
+        </div>
+
+        <div class="cake-container">
+
+            <div class="cake">
+
+                <div class="candles" id="candles">
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="stick"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="stick"></div>
+                    </div>
+
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="stick"></div>
+                    </div>
+
+                </div>
+
+                <div class="cake-top"></div>
+                <div class="cake-middle"></div>
+                <div class="cake-bottom"></div>
+
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+        <h3 id="cake-message">
+            Make a wish! 🌸
+        </h3>
+
+        <p class="cake-description" id="cake-description">
+            Close your eyes and make a.
+        </p>
+
+        <button class="main-button" id="blow-button"
+                onclick="blowCandles()">
+            Blow out the candles ✨
+        </button>
+
+        <button class="secondary-button" id="relight-button"
+                onclick="relightCandles()" hidden>
+            Light the candles again ♡
+        </button>
+
+    </section>
+
+    <section class="final-section">
+
+        <div class="final-card">
+
+            <div class="final-flowers">🌸 🌷 🌸</div>
+
+            <h2>One More Thing...</h2>
+
+            <p>
+                I hope this little surprise brings
+                a smile to your face.
+            </p>
+
+            <h3>
+                Wishing you a beautiful year ahead!
+            </h3>
+
+            <p class="final-note">
+                Better late than never, diba? ♡
+            </p>
+
+            <div class="final-decoration">✿ ❀ ✿</div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Made especially for you ♡</p>
+        <span>May you always be with happiness and love 🌷</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
